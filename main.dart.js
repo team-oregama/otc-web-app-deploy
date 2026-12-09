@@ -169101,17 +169101,17 @@ if(r!=null){n=r
 m=t.JX
 n=A.G(new A.bU(new A.a0(n,new A.cn5(),A.a1(n).i("a0<1,jo?>")),m),m.i("I.E"))
 j.db=n
-for(l=0;l<7;++l){o=B.kp[l]
-if(!B.c.u(j.db,o))B.c.C(j.db,o)}}else j.db=A.d1(B.kp,!0,t.rF)
+for(l=0;l<7;++l){o=B.ko[l]
+if(!B.c.u(j.db,o))B.c.C(j.db,o)}}else j.db=A.d1(B.ko,!0,t.rF)
 if(q!=null){n=q
 m=t.JX
 m=A.dK(new A.bU(new A.a0(n,new A.cn6(),A.a1(n).i("a0<1,jo?>")),m),m.i("I.E"))
 j.dx=m
-m.C(0,B.cV)}else j.dx=A.du(B.kp,t.rF)
+m.C(0,B.cV)}else j.dx=A.du(B.ko,t.rF)
 if(j.dy&&B.c.u(j.db,B.cV)){B.c.N(j.db,B.cV)
 B.c.aV(j.db,0,B.cV)}}catch(k){n=t.rF
-j.db=A.d1(B.kp,!0,n)
-j.dx=A.du(B.kp,n)}},
+j.db=A.d1(B.ko,!0,n)
+j.dx=A.du(B.ko,n)}},
 uJ(){var s=0,r=A.k(t.H),q=1,p=[],o=this,n,m,l,k,j
 var $async$uJ=A.l(function(a,b){if(a===1){p.push(b)
 s=q}for(;;)switch(s){case 0:q=3
@@ -169447,12 +169447,12 @@ r.toString
 A.dk(B.S,new A.cnz(this,s.ax,s),r,!0,null,t.z)}}
 A.cn5.prototype={
 $1(a){var s,r
-try{s=A.k2(B.kp,a)
+try{s=A.k2(B.ko,a)
 return s}catch(r){return null}},
 $S:387}
 A.cn6.prototype={
 $1(a){var s,r
-try{s=A.k2(B.kp,a)
+try{s=A.k2(B.ko,a)
 return s}catch(r){return null}},
 $S:387}
 A.cnl.prototype={
@@ -172586,17 +172586,17 @@ if(r!=null){n=r
 m=t.hz
 n=A.G(new A.bU(new A.a0(n,new A.cBv(),A.a1(n).i("a0<1,jr?>")),m),m.i("I.E"))
 j.dx=n
-for(l=0;l<7;++l){o=B.kn[l]
-if(!B.c.u(j.dx,o))B.c.C(j.dx,o)}}else j.dx=A.d1(B.kn,!0,t.Ih)
+for(l=0;l<7;++l){o=B.km[l]
+if(!B.c.u(j.dx,o))B.c.C(j.dx,o)}}else j.dx=A.d1(B.km,!0,t.Ih)
 if(q!=null){n=q
 m=t.hz
 m=A.dK(new A.bU(new A.a0(n,new A.cBw(),A.a1(n).i("a0<1,jr?>")),m),m.i("I.E"))
 j.dy=m
-m.C(0,B.cZ)}else j.dy=A.du(B.kn,t.Ih)
+m.C(0,B.cZ)}else j.dy=A.du(B.km,t.Ih)
 if(j.fr&&B.c.u(j.dx,B.cZ)){B.c.N(j.dx,B.cZ)
 B.c.aV(j.dx,0,B.cZ)}return}}catch(k){}n=t.Ih
-j.dx=A.d1(B.kn,!0,n)
-j.dy=A.du(B.kn,n)},
+j.dx=A.d1(B.km,!0,n)
+j.dy=A.du(B.km,n)},
 uw(){var s=0,r=A.k(t.H),q,p=2,o=[],n=this,m,l,k,j,i
 var $async$uw=A.l(function(a,b){if(a===1){o.push(b)
 s=p}for(;;)switch(s){case 0:p=4
@@ -172984,12 +172984,12 @@ p.r=s==null?null:s.b}},
 $S:0}
 A.cBv.prototype={
 $1(a){var s,r
-try{s=A.k2(B.kn,a)
+try{s=A.k2(B.km,a)
 return s}catch(r){return null}},
 $S:407}
 A.cBw.prototype={
 $1(a){var s,r
-try{s=A.k2(B.kn,a)
+try{s=A.k2(B.km,a)
 return s}catch(r){return null}},
 $S:407}
 A.cBN.prototype={
@@ -173798,17 +173798,17 @@ if(r!=null){n=r
 m=t.B4
 n=A.G(new A.bU(new A.a0(n,new A.cFp(),A.a1(n).i("a0<1,iC?>")),m),m.i("I.E"))
 j.Z=n
-for(l=0;l<10;++l){o=B.kq[l]
-if(!B.c.u(j.Z,o))B.c.C(j.Z,o)}}else j.Z=A.d1(B.kq,!0,t.FT)
+for(l=0;l<10;++l){o=B.kp[l]
+if(!B.c.u(j.Z,o))B.c.C(j.Z,o)}}else j.Z=A.d1(B.kp,!0,t.FT)
 if(q!=null){n=q
 m=t.B4
 m=A.dK(new A.bU(new A.a0(n,new A.cFq(),A.a1(n).i("a0<1,iC?>")),m),m.i("I.E"))
 j.ac=m
-m.C(0,B.d_)}else j.ac=A.du(B.kq,t.FT)
+m.C(0,B.d_)}else j.ac=A.du(B.kp,t.FT)
 if(j.a6&&B.c.u(j.Z,B.d_)){B.c.N(j.Z,B.d_)
 B.c.aV(j.Z,0,B.d_)}return}}catch(k){}n=t.FT
-j.Z=A.d1(B.kq,!0,n)
-j.ac=A.du(B.kq,n)},
+j.Z=A.d1(B.kp,!0,n)
+j.ac=A.du(B.kp,n)},
 uz(){var s=0,r=A.k(t.H),q=1,p=[],o=this,n,m,l,k,j
 var $async$uz=A.l(function(a,b){if(a===1){p.push(b)
 s=q}for(;;)switch(s){case 0:q=3
@@ -174269,12 +174269,12 @@ J.e8(s,r.a,r)}q.X=s},
 $S:0}
 A.cFp.prototype={
 $1(a){var s,r
-try{s=A.k2(B.kq,a)
+try{s=A.k2(B.kp,a)
 return s}catch(r){return null}},
 $S:414}
 A.cFq.prototype={
 $1(a){var s,r
-try{s=A.k2(B.kq,a)
+try{s=A.k2(B.kp,a)
 return s}catch(r){return null}},
 $S:414}
 A.cFH.prototype={
@@ -194664,17 +194664,17 @@ if(r!=null){n=r
 m=t.sn
 n=A.G(new A.bU(new A.a0(n,new A.bJ5(),A.a1(n).i("a0<1,k_?>")),m),m.i("I.E"))
 j.dx=n
-for(l=0;l<5;++l){o=B.ko[l]
-if(!B.c.u(j.dx,o))B.c.C(j.dx,o)}}else j.dx=A.d1(B.ko,!0,t.gd)
+for(l=0;l<5;++l){o=B.kn[l]
+if(!B.c.u(j.dx,o))B.c.C(j.dx,o)}}else j.dx=A.d1(B.kn,!0,t.gd)
 if(q!=null){n=q
 m=t.sn
 m=A.dK(new A.bU(new A.a0(n,new A.bJ6(),A.a1(n).i("a0<1,k_?>")),m),m.i("I.E"))
 j.dy=m
-m.C(0,B.cK)}else j.dy=A.du(B.ko,t.gd)
+m.C(0,B.cK)}else j.dy=A.du(B.kn,t.gd)
 if(j.fr&&B.c.u(j.dx,B.cK)){B.c.N(j.dx,B.cK)
 B.c.aV(j.dx,0,B.cK)}}catch(k){n=t.gd
-j.dx=A.d1(B.ko,!0,n)
-j.dy=A.du(B.ko,n)}},
+j.dx=A.d1(B.kn,!0,n)
+j.dy=A.du(B.kn,n)}},
 tT(){var s=0,r=A.k(t.H),q=1,p=[],o=this,n,m,l,k,j
 var $async$tT=A.l(function(a,b){if(a===1){p.push(b)
 s=q}for(;;)switch(s){case 0:q=3
@@ -195008,12 +195008,12 @@ if(k==null){k=n.n
 if(k==null)k=n.k3}return A.q(p,q,B.f,p,p,new A.w(m,p,A.at(k.q(0.5),B.n,1),l,p,p,B.m),p,p,p,p,B.cd,p,p,p)}}
 A.bJ5.prototype={
 $1(a){var s,r
-try{s=A.k2(B.ko,a)
+try{s=A.k2(B.kn,a)
 return s}catch(r){return null}},
 $S:497}
 A.bJ6.prototype={
 $1(a){var s,r
-try{s=A.k2(B.ko,a)
+try{s=A.k2(B.kn,a)
 return s}catch(r){return null}},
 $S:497}
 A.bJl.prototype={
@@ -220250,13 +220250,13 @@ q.Z=m!==!1
 if(o!=null){m=t.G1
 m=A.G(new A.bU(new A.a0(o,new A.cLb(),A.a1(o).i("a0<1,hV?>")),m),m.i("I.E"))
 q.n=m
-for(s=0;s<13;++s){r=B.km[s]
-if(!B.c.u(q.n,r))B.c.C(q.n,r)}}else q.n=A.d1(B.km,!0,t.XE)
+for(s=0;s<13;++s){r=B.kl[s]
+if(!B.c.u(q.n,r))B.c.C(q.n,r)}}else q.n=A.d1(B.kl,!0,t.XE)
 if(q.Z&&B.c.u(q.n,B.cv)){B.c.N(q.n,B.cv)
 B.c.aV(q.n,0,B.cv)}if(n!=null){m=t.G1
 m=A.dK(new A.bU(new A.a0(n,new A.cLc(),A.a1(n).i("a0<1,hV?>")),m),m.i("I.E"))
 q.X=m
-m.C(0,B.cv)}else q.X=A.du(B.km,t.XE)},
+m.C(0,B.cv)}else q.X=A.du(B.kl,t.XE)},
 QA(){var s="StringList",r=$.aj().$1$0(t.C),q=this.n,p=A.a1(q).i("a0<1,d>")
 q=A.G(new A.a0(q,new A.cLl(),p),p.i("a7.E"))
 r.b0(s,"purchase_items_column_order",q)
@@ -220828,7 +220828,7 @@ $1(a){return a.a===this.a.Q},
 $S:184}
 A.cLb.prototype={
 $1(a){var s,r
-try{s=B.c.dj(B.km,new A.cLa(a))
+try{s=B.c.dj(B.kl,new A.cLa(a))
 return s}catch(r){return null}},
 $S:586}
 A.cLa.prototype={
@@ -220836,7 +220836,7 @@ $1(a){return a.b===this.a},
 $S:151}
 A.cLc.prototype={
 $1(a){var s,r
-try{s=B.c.dj(B.km,new A.cL9(a))
+try{s=B.c.dj(B.kl,new A.cL9(a))
 return s}catch(r){return null}},
 $S:586}
 A.cL9.prototype={
@@ -222026,8 +222026,8 @@ s.QA()},
 $S:0}
 A.cLs.prototype={
 $0(){var s=this.a,r=t.XE
-s.X=A.du(B.km,r)
-s.n=A.d1(B.km,!0,r)
+s.X=A.du(B.kl,r)
+s.n=A.d1(B.kl,!0,r)
 s.Z=!0},
 $S:0}
 A.cLt.prototype={
@@ -223340,7 +223340,7 @@ A.il.prototype={
 T(){return"PurchaseRequestAccumulatedColumn."+this.b}}
 A.ZZ.prototype={
 W(){var s=null,r=$.af(),q=A.fp(0,s,s),p=t.e5
-return new A.a6y(new A.aB(B.U,r),q,new A.aB(B.U,r),A.d1(B.ks,!0,p),A.du(B.ks,p),s,s)}}
+return new A.a6y(new A.aB(B.U,r),q,new A.aB(B.U,r),A.d1(B.kr,!0,p),A.du(B.kr,p),s,s)}}
 A.a6y.prototype={
 a1(){var s,r,q=this
 q.a4()
@@ -223366,7 +223366,7 @@ m.Z=k!==!1
 s=l.cB(u.aB)
 if(s!=null&&s.length!==0){k=t.XU
 r=A.G(new A.bU(new A.a0(s,new A.cSz(),A.a1(s).i("a0<1,il?>")),k),k.i("I.E"))
-for(q=0;q<8;++q){p=B.ks[q]
+for(q=0;q<8;++q){p=B.kr[q]
 if(!B.c.u(r,p))r.push(p)}m.n=r}if(m.Z&&B.c.u(m.n,B.d1)){B.c.N(m.n,B.d1)
 B.c.aV(m.n,0,B.d1)}o=l.cB(u.a4)
 if(o!=null&&o.length!==0){k=t.XU
@@ -223623,13 +223623,13 @@ A.cTk.prototype={
 $0(){this.a.w=null},
 $S:0}
 A.cSz.prototype={
-$1(a){return A.er(new A.ad(B.ks,new A.cSy(a),t.jF))},
+$1(a){return A.er(new A.ad(B.kr,new A.cSy(a),t.jF))},
 $S:603}
 A.cSy.prototype={
 $1(a){return a.b===this.a},
 $S:108}
 A.cSA.prototype={
-$1(a){return A.er(new A.ad(B.ks,new A.cSx(a),t.jF))},
+$1(a){return A.er(new A.ad(B.kr,new A.cSx(a),t.jF))},
 $S:603}
 A.cSx.prototype={
 $1(a){return a.b===this.a},
@@ -223755,8 +223755,8 @@ s.QV()},
 $S:0}
 A.cSL.prototype={
 $0(){var s=this.a,r=t.e5
-s.X=A.du(B.ks,r)
-s.n=A.d1(B.ks,!0,r)
+s.X=A.du(B.kr,r)
+s.n=A.d1(B.kr,!0,r)
 s.Z=!0},
 $S:0}
 A.cSM.prototype={
@@ -224240,7 +224240,7 @@ A.hX.prototype={
 T(){return"PurchaseRequestItemColumn."+this.b}}
 A.a_8.prototype={
 W(){var s=null,r=$.af(),q=A.fp(0,s,s),p=t.fL
-return new A.a6F(new A.aB(B.U,r),q,new A.aB(B.U,r),A.d1(B.kr,!0,p),A.du(B.kr,p),s,s)}}
+return new A.a6F(new A.aB(B.U,r),q,new A.aB(B.U,r),A.d1(B.kq,!0,p),A.du(B.kq,p),s,s)}}
 A.a6F.prototype={
 a1(){var s,r,q=this
 q.a4()
@@ -224275,7 +224275,7 @@ s=n.cB("purchase_request_items_columns_order_v1")
 if(s!=null&&s.length!==0){m=A.a1(s).i("a0<1,hX>")
 m=A.G(new A.a0(s,new A.cZa(),m),m.i("a7.E"))
 o.Z=m
-for(r=0;r<10;++r){q=B.kr[r]
+for(r=0;r<10;++r){q=B.kq[r]
 if(!B.c.u(o.Z,q))B.c.C(o.Z,q)}}p=n.cB(u.F)
 if(p!=null&&p.length!==0){m=new A.a0(p,new A.cZb(),A.a1(p).i("a0<1,hX>")).iy(0)
 o.ac=m
@@ -224597,7 +224597,7 @@ s.ay=r.c
 s.ch=r.d},
 $S:0}
 A.cZa.prototype={
-$1(a){return B.c.eV(B.kr,new A.cZ8(a),new A.cZ9())},
+$1(a){return B.c.eV(B.kq,new A.cZ8(a),new A.cZ9())},
 $S:610}
 A.cZ8.prototype={
 $1(a){return a.b===this.a},
@@ -224606,7 +224606,7 @@ A.cZ9.prototype={
 $0(){return B.cF},
 $S:612}
 A.cZb.prototype={
-$1(a){return B.c.eV(B.kr,new A.cZ6(a),new A.cZ7())},
+$1(a){return B.c.eV(B.kq,new A.cZ6(a),new A.cZ7())},
 $S:610}
 A.cZ6.prototype={
 $1(a){return a.b===this.a},
@@ -224741,8 +224741,8 @@ s.qZ()},
 $S:0}
 A.cZm.prototype={
 $0(){var s=this.a,r=t.fL
-s.ac=A.du(B.kr,r)
-s.Z=A.d1(B.kr,!0,r)
+s.ac=A.du(B.kq,r)
+s.Z=A.d1(B.kq,!0,r)
 s.a6=!0},
 $S:0}
 A.cZn.prototype={
@@ -225215,13 +225215,13 @@ s=n.cB("purchase_requests_columns_order_v1")
 if(s!=null&&s.length!==0){m=A.a1(s).i("a0<1,hW>")
 m=A.G(new A.a0(s,new A.d0G(),m),m.i("a7.E"))
 o.ry=m
-for(r=0;r<12;++r){q=B.kl[r]
-if(!B.c.u(o.ry,q))B.c.C(o.ry,q)}}else o.ry=A.d1(B.kl,!0,t.qB)
+for(r=0;r<12;++r){q=B.ks[r]
+if(!B.c.u(o.ry,q))B.c.C(o.ry,q)}}else o.ry=A.d1(B.ks,!0,t.qB)
 if(o.x1&&B.c.u(o.ry,B.cw)){B.c.N(o.ry,B.cw)
 B.c.aV(o.ry,0,B.cw)}p=n.cB("purchase_requests_columns_visibility_v1")
 if(p!=null&&p.length!==0){m=new A.a0(p,new A.d0H(),A.a1(p).i("a0<1,hW>")).iy(0)
 o.to=m
-m.C(0,B.cw)}else o.to=A.du(B.kl,t.qB)},
+m.C(0,B.cw)}else o.to=A.du(B.ks,t.qB)},
 QJ(){var s="StringList",r=$.aj().$1$0(t.C),q=this.ry,p=A.a1(q).i("a0<1,d>")
 q=A.G(new A.a0(q,new A.d0N(),p),p.i("a7.E"))
 r.b0(s,"purchase_requests_columns_order_v1",q)
@@ -225514,7 +225514,7 @@ q=i>0
 if(q){p=r.d
 if(p==null)p=r.b}else{p=r.RG
 if(p==null)p=r.k2}o=A.f(12)
-n=i===1?"invoice":"invoices"
+n=i===1?"order":"orders"
 m=s.ok.Q
 if(m==null)q=g
 else{if(q){q=r.e
@@ -225564,7 +225564,7 @@ s.z=r.c
 s.Q=r.d},
 $S:0}
 A.d0G.prototype={
-$1(a){return B.c.eV(B.kl,new A.d0E(a),new A.d0F())},
+$1(a){return B.c.eV(B.ks,new A.d0E(a),new A.d0F())},
 $S:616}
 A.d0E.prototype={
 $1(a){return a.b===this.a},
@@ -225573,7 +225573,7 @@ A.d0F.prototype={
 $0(){return B.cw},
 $S:618}
 A.d0H.prototype={
-$1(a){return B.c.eV(B.kl,new A.d0C(a),new A.d0D())},
+$1(a){return B.c.eV(B.ks,new A.d0C(a),new A.d0D())},
 $S:616}
 A.d0C.prototype={
 $1(a){return a.b===this.a},
@@ -225697,8 +225697,8 @@ s.QJ()},
 $S:0}
 A.d0U.prototype={
 $0(){var s=this.a,r=t.qB
-s.to=A.du(B.kl,r)
-s.ry=A.d1(B.kl,!0,r)
+s.to=A.du(B.ks,r)
+s.ry=A.d1(B.ks,!0,r)
 s.x1=!0},
 $S:0}
 A.d0V.prototype={
@@ -254163,19 +254163,6 @@ B.Wf=new A.bM(B.nf,B.dS,B.df,t.Q2)
 B.ad9=s([B.X8,B.Wf],A.b3("Y<bM<rR>>"))
 B.ada=s(["id","account_number","created_at","updated_at","branch_name","ifsc_code","account_holder_name","created_by","updated_by","organisation","bank"],t.s)
 B.adc=s(["total_orders","completed_orders","cancelled_orders","draft_orders","transacting_customers","non_transacting_customers","repeat_customers"],t.s)
-B.cw=new A.hW("Actions",80,null,!1,0,"actions")
-B.asb=new A.hW("Request #",200,"request_number",!1,1,"requestNumber")
-B.as2=new A.hW("Store",220,"store",!1,2,"store")
-B.as5=new A.hW("Request Date",160,"request_datetime",!1,3,"requestDatetime")
-B.as3=new A.hW("Status",190,"status",!1,4,"status")
-B.asa=new A.hW("Items",110,"total_items",!0,5,"totalItems")
-B.as7=new A.hW("Quantity",110,"total_quantity",!0,6,"totalQuantity")
-B.as6=new A.hW("Purchases",120,null,!0,7,"purchases")
-B.as9=new A.hW("Notes",180,null,!1,8,"notes")
-B.as8=new A.hW("Status Notes",180,null,!1,9,"statusNotes")
-B.as4=new A.hW("Created At",180,"created_at",!1,10,"createdAt")
-B.as1=new A.hW("Updated At",180,"updated_at",!1,11,"updatedAt")
-B.kl=s([B.cw,B.asb,B.as2,B.as5,B.as3,B.asa,B.as7,B.as6,B.as9,B.as8,B.as4,B.as1],t.nW)
 B.jE=new A.rK(0,"range")
 B.Wm=new A.bM(B.jE,B.bs,B.dJ,t.ud)
 B.n4=new A.rK(1,"exact")
@@ -254194,7 +254181,7 @@ B.arS=new A.hV("Expiry Date",145,"expiry_date",9,"expiryDate")
 B.arP=new A.hV("Mfg Date",140,"manufacturing_date",10,"manufacturingDate")
 B.arO=new A.hV("Created At",160,"created_at",11,"createdAt")
 B.arR=new A.hV("Updated At",160,"updated_at",12,"updatedAt")
-B.km=s([B.cv,B.arT,B.arQ,B.QY,B.QZ,B.R0,B.arN,B.R1,B.R_,B.arS,B.arP,B.arO,B.arR],t.NQ)
+B.kl=s([B.cv,B.arT,B.arQ,B.QY,B.QZ,B.R0,B.arN,B.R1,B.R_,B.arS,B.arP,B.arO,B.arR],t.NQ)
 B.aHe=new A.a2c(null)
 B.UU=new A.Vn(null)
 B.adg=s([B.aHe,B.UU],t.p)
@@ -254223,7 +254210,7 @@ B.arq=new A.jr("Category",170,"category__name",3,"category")
 B.arv=new A.jr("Description",240,null,4,"description")
 B.aru=new A.jr("Created At",180,"created_at",5,"createdAt")
 B.arr=new A.jr("Updated At",180,"updated_at",6,"updatedAt")
-B.kn=s([B.cZ,B.art,B.ars,B.arq,B.arv,B.aru,B.arr],t.ZS)
+B.km=s([B.cZ,B.art,B.ars,B.arq,B.arv,B.aru,B.arr],t.ZS)
 B.ed=new A.lj(0,"icon")
 B.eL=new A.lj(1,"input")
 B.cj=new A.lj(2,"label")
@@ -254311,7 +254298,7 @@ B.US=new A.k_("Name",240,"name",1,"name")
 B.UQ=new A.k_("Code",140,"code",2,"code")
 B.UT=new A.k_("Created At",180,"created_at",3,"createdAt")
 B.UR=new A.k_("Updated At",180,"updated_at",4,"updatedAt")
-B.ko=s([B.cK,B.US,B.UQ,B.UT,B.UR],t.Sm)
+B.kn=s([B.cK,B.US,B.UQ,B.UT,B.UR],t.Sm)
 B.adE=s(["Q1","Q2","Q3","Q4"],t.s)
 B.adF=s([-1,0,0,1,0,0,-1,0,1,0,0,0,-1,1,0,1,1,1,1,0],t.n)
 B.adG=s(["facebook","instagram","youtube","x","whatsapp","linkedin"],t.s)
@@ -254386,7 +254373,7 @@ B.apu=new A.jo("Unit",160,"unit__name",3,"unit")
 B.apy=new A.jo("Description",240,null,4,"description")
 B.apw=new A.jo("Created At",180,"created_at",5,"createdAt")
 B.apv=new A.jo("Updated At",180,"updated_at",6,"updatedAt")
-B.kp=s([B.cV,B.apx,B.z8,B.apu,B.apy,B.apw,B.apv],t.U8)
+B.ko=s([B.cV,B.apx,B.z8,B.apu,B.apy,B.apw,B.apv],t.U8)
 B.adX=s(["subtotal","discount","taxable","tax","total","draft_total","completed_total","cancelled_total","average_order_value","average_completed_order_value"],t.s)
 B.adY=s(["id","created_at","updated_at","file","created_by","updated_by","payment"],t.s)
 B.hp=new A.rt(0,"range")
@@ -254404,7 +254391,7 @@ B.ary=new A.iC("SKU",140,"sku",6,"sku")
 B.arz=new A.iC("Notes",180,null,7,"notes")
 B.arD=new A.iC("Created At",180,"created_at",8,"createdAt")
 B.arx=new A.iC("Updated At",180,"updated_at",9,"updatedAt")
-B.kq=s([B.d_,B.arC,B.arA,B.zu,B.tE,B.arB,B.ary,B.arz,B.arD,B.arx],t.sL)
+B.kp=s([B.d_,B.arC,B.arA,B.zu,B.tE,B.arB,B.ary,B.arz,B.arD,B.arx],t.sL)
 B.ae_=s(["id","created_at","updated_at","base_price","mrp","created_by","updated_by","product","pack_size"],t.s)
 B.cF=new A.hX("Actions",80,null,!1,0,"actions")
 B.asj=new A.hX("Purchase Request",200,null,!1,1,"purchaseRequest")
@@ -254416,7 +254403,7 @@ B.asi=new A.hX("Notes",220,null,!1,6,"notes")
 B.ase=new A.hX("Active",110,"is_active",!1,7,"active")
 B.ask=new A.hX("Created At",180,"created_at",!1,8,"createdAt")
 B.ash=new A.hX("Updated At",180,"updated_at",!1,9,"updatedAt")
-B.kr=s([B.cF,B.asj,B.asd,B.asg,B.asc,B.asf,B.asi,B.ase,B.ask,B.ash],A.b3("Y<hX>"))
+B.kq=s([B.cF,B.asj,B.asd,B.asg,B.asc,B.asf,B.asi,B.ase,B.ask,B.ash],A.b3("Y<hX>"))
 B.GD=s(["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],t.s)
 B.ae4=s(["id","created_at","updated_at","category","registration_number","license_holder","created_by","updated_by","store"],t.s)
 B.d1=new A.il("Actions",80,!1,0,"actions")
@@ -254427,7 +254414,7 @@ B.arW=new A.il("Marketer",180,!1,4,"marketer")
 B.arX=new A.il("Confirmed Qty",130,!0,5,"totalConfirmedQuantity")
 B.arV=new A.il("Requests",110,!0,6,"requestCount")
 B.arY=new A.il("Stores",160,!1,7,"stores")
-B.ks=s([B.d1,B.arU,B.as_,B.arZ,B.arW,B.arX,B.arV,B.arY],A.b3("Y<il>"))
+B.kr=s([B.d1,B.arU,B.as_,B.arZ,B.arW,B.arX,B.arV,B.arY],A.b3("Y<il>"))
 B.ae6=s(["id","store","bank_account","created_at","updated_at","created_by","updated_by"],t.s)
 B.ae7=s(["total_orders","status","amounts","items","payments"],t.s)
 B.jQ=new A.t_(0,"leading")
@@ -254437,6 +254424,19 @@ B.np=new A.t_(3,"trailing")
 B.ae8=s([B.jQ,B.h0,B.jR,B.np],A.b3("Y<t_>"))
 B.ae9=s(["total_variants","total_confirmed_quantity","unique_requests","unique_stores","unique_products"],t.s)
 B.aea=s(["total_spent","average_revenue_per_customer","average_revenue_per_transacting_customer","average_order_value","captured_amount","outstanding_amount"],t.s)
+B.cw=new A.hW("Actions",80,null,!1,0,"actions")
+B.asb=new A.hW("Request #",200,"request_number",!1,1,"requestNumber")
+B.as2=new A.hW("Store",220,"store",!1,2,"store")
+B.as5=new A.hW("Request Date",160,"request_datetime",!1,3,"requestDatetime")
+B.as3=new A.hW("Status",190,"status",!1,4,"status")
+B.asa=new A.hW("Items",110,"total_items",!0,5,"totalItems")
+B.as6=new A.hW("Quantity",110,"total_quantity",!0,6,"totalQuantity")
+B.as8=new A.hW("Orders",120,null,!0,7,"purchases")
+B.as9=new A.hW("Notes",180,null,!1,8,"notes")
+B.as7=new A.hW("Status Notes",180,null,!1,9,"statusNotes")
+B.as4=new A.hW("Created At",180,"created_at",!1,10,"createdAt")
+B.as1=new A.hW("Updated At",180,"updated_at",!1,11,"updatedAt")
+B.ks=s([B.cw,B.asb,B.as2,B.as5,B.as3,B.asa,B.as6,B.as8,B.as9,B.as7,B.as4,B.as1],t.nW)
 B.aec=s(["count","unique_stores","unique_organisations","unique_license_holders","seed_licenses","fertiliser_licenses","pesticide_licenses","perpetual_licenses","licenses_with_expiry","valid_licenses","expired_licenses","expiring_soon_licenses","licenses_with_issue_date","licenses_without_issue_date","active_licenses","inactive_licenses"],t.s)
 B.YJ=new A.Fh(0,"auto")
 B.YK=new A.Fh(1,"full")
